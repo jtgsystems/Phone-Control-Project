@@ -4,9 +4,9 @@
   "description": "Advanced Android device control with modern web interface and wireless support",
   "main": "src/main.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "nodemon src/server.js",
-    "build": "webpack --mode production",
+    "start": "node init && node src/server.js",
+    "dev": "node init && nodemon src/server.js",
+    "build": "node init && webpack --mode production",
     "test": "jest",
     "install-deps": "npm install && python -m pip install -r requirements.txt",
     "electron": "electron electron-main.js",
