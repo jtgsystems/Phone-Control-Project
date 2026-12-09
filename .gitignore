@@ -18,16 +18,14 @@ build/
 # OS & IDE
 .DS_Store
 Thumbs.db
-.vscode/
 .idea/
 *.swp
 *.swo
 
 # Environment & Secrets
-.env
-.env.local
 .env.*.local
 
 # Logs
 logs/
 *.log
+config.bat
